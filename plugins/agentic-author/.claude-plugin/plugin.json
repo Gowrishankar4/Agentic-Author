@@ -1,0 +1,27 @@
+{
+  "name": "agentic-author",
+  "displayName": "Agentic Author",
+  "version": "1.0.0",
+  "description": "Write a whole book with an AI agent — fiction or nonfiction — one piece at a time, with you approving every piece. It starts with a short click-to-answer interview (title, fiction or nonfiction, genre, core idea, reader, length, voice), plans the book with you, and writes each piece into a review area first. Nonfiction gets checked sources and an editor's review per chapter; fiction gets a story bible, a continuity log and scene-by-scene writing. Nothing joins the book until you say yes.",
+  "author": {
+    "name": "Gowrishankar Sivagnanam",
+    "email": "gowrishankarsivagnanam@gmail.com"
+  },
+  "homepage": "https://github.com/Gowrishankar4/agentic-author",
+  "repository": "https://github.com/Gowrishankar4/agentic-author",
+  "documentationUrl": "https://github.com/Gowrishankar4/agentic-author#readme",
+  "supportUrl": "https://github.com/Gowrishankar4/agentic-author/issues",
+  "privacyPolicyUrl": "https://github.com/Gowrishankar4/agentic-author/blob/main/PRIVACY.md",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "book",
+    "author",
+    "novel",
+    "fiction",
+    "nonfiction",
+    "memoir",
+    "editing",
+    "publishing"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "agentic-author",
+  "description": "Write a book with an AI agent, one approved piece at a time.",
+  "owner": {
+    "name": "Gowrishankar Sivagnanam"
+  },
+  "plugins": [
+    {
+      "name": "agentic-author",
+      "source": "./plugins/agentic-author",
+      "description": "Click-to-answer interview → book plan → one piece at a time in review → you approve → into the book. Fiction and nonfiction."
+    }
+  ]
+}
